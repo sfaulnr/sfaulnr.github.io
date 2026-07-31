@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Percabangan If else If  - Tabel</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			background: #B0E0A8;
+			text-align: center;
+			padding: 50px;
+		}
+
+		table {
+			margin: auto;
+			border-collapse: collapse;
+			width: 60%;
+			background: ghostwhite;
+			box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+		}
+
+		th, td {
+			padding: 12px;
+			border: 1px solid #ddd;
+		}
+
+		th {
+			background-color: #B4CFEC;
+			color: Biru Pastel ;
+		}
+
+		h2 {
+			margin-bottom: 20px;
+
+		}
+	</style>
+</head>
+<body>
+	<div><h3>"Mungkin Nilai bukan kunci kesuksesan tetapi itu hasil yang telah kamu perjuangkan"</h3></div>
+	<script>
+		var nama = prompt("Masukkan nama siswa:");
+		var mapel = prompt("Masukkan mata pelajaran:");
+		var kelas= prompt("Masukkan kelas:");
+		var nilai = prompt("Masukkan nilai ujian:");
+
+		nilai = parseInt(nilai);
+
+		var keterangan;
+
+		if (nilai >= 90)  {
+			keterangan = "A (Sangat Baik)";
+		}else if (nilai >= 80) {
+			keterangan = "B (Baik)";
+		}else if (nilai >= 70) {
+			keterangan = "C (Cukup)";
+		}else if (nilai >= 60) {
+			keterangan = "D (Kurang)";
+		} else {
+			keterangan = "E (Tidak Lulus)";
+		}
+   		
+		document.write("<h1>Hasil Nilai Siswa💯</h1>");
+		document.write("<table>");
+		document.write("<tr><th>Data</th><th>Hasil</th></tr>");
+		document.write("<tr><td>Nama</td><td>" + nama + "</td></tr>");
+		document.write("<tr><td>Kelas</td><td>" + kelas + "</td></tr>");
+		document.write("<tr><td>Mata Pelajaran</td><td>" + mapel + "</td></tr>");
+		document.write("<tr><td>Nilai</td><td>" + nilai + "</td></tr>");
+		document.write("<tr><td>Keterangan</td><td>" + keterangan + "</td></tr>");
+		document.write("</table>");
+		document.write("<p><h2>Apapun hasilnya itu sebagai bukti perjuanganmu😊👌</p></h2>");
+
+	</script>
+</body>
+</html>

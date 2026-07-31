@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Portofolio - Safa Aulia Nur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+    <nav>
+        <h2 class="logo">My Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skill">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <img src="safa.png.jpeg" alt="Foto Profil" class="foto-kotak">
+
+        <h1 class="nama-home">Halo, saya <span class="highlight-pink">Safa Aulia Nur</span></h1>
+        
+        <div class="home-content">
+            <p class="home-text">
+                <b>Selamat datang</b> di website portofolio saya.
+                 Disini saya suka sekali berselancar di Media Sosial yang selalu disebut <b>MEDSOS</b>
+                  walaupun mungkin masih terbilang masih kurang dalam pengetahuan.
+                  Tetapi saya akan terus mencari tahu apa sih HTML, CSS, JAVASCRIPT, DLL. 
+            </p>
+            <p class="home-text">
+                Awalnya saya sempet ragu untuk masuk ke jurusan ini karena saya mempunyai rasa sangat ingin tahu,
+                 jadi saya memilih Jurusan ini <b>Pengembangan Perangkat Lunak dan Gim</b>, dan saya juga suka membuat
+                  Konten Vlog yaitu <b>A Day In My Life</b> kegabutan saya yang mungkin sangat bermanfaat.
+                  Saya jadi tahu cara ngedit seorang <b>Konten Kreator</b>, mulai dari ngerekam, memposisikan tempat kamera,
+                   setting  kamera, cari referensi, masukin Voice Over, tag-in "#" biar "FYP", DLL.
+                   Ditambah juga bisa menjadi sumber berpenghasilan seperti Affiliate, Freelance, Endorsement, DLL.
+            </p>
+        </div>
+    </section>
+    
+    <hr>
+
+    <section id="skill" class="section">
+        <h2><b><i>✨Skills✨</i></b></h2>
+        <div class="skill-container">
+            <img src="html2.png" alt="Skill 1" class="skill-img">
+            <img src="CSS.png.jpeg.png" alt="CSS" class="skill-img">
+            <img src="images.png" alt="Skill 3" class="skill-img">
+            <img src="capcut2.png" alt="Capcut" class="skill-img">
+        </div>
+    </section>
+       
+    <hr>
+<section id="contact" class="section">
+        <h2><b><i>Contact</i></b></h2>
+        <form id="contactForm">
+            <input type="text" id="nama" placeholder="Nama" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <textarea id="pesan" placeholder="Pesan" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+
+        <div id="contactModal" class="contact-modal">
+            <div class="contact-modal-content">
+                <h3 style="color: #ff4a7d;">Terima Kasih! ✨</h3>
+                <p>Selamat pesan anda telah dikirim</p>
+                <button class="btn-close-popup" onclick="closePopup()">Tutup</button>
+            </div>
+        </div>
+    </section>
+</section>
+ 
+    
+    <hr>
+    
+    <section id="gallery" class="section">
+        <h2><b><i>📸 Gallery</i></b></h2>
+
+        <div class="gallery-container">
+            <div class="card">
+                <img src="1.png.jpeg" class="card-img" alt="Hasil Codingan">
+                <div class="card-body">
+                    <h3 class="card-title">Codingan</h3>
+                    <p class="card-text">Ini adalah codingan tugas yang diberikan oleh Guru Pengajar.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="2.png.jpeg" class="card-img" alt="Berorganisasi">
+                <div class="card-body">
+                    <h3 class="card-title">Berorganisasi</h3>
+                    <p class="card-text">Berpengalaman mengikuti ekstrakurikuler PMR pada masa SMP dan pernah meraih kejuaraan pada saat lomba, dan sekarang saya join (mengikuti) Ekstrakurikuler Pramuka untuk mencari pengalaman baru.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="capcut.png.jpeg" class="card-img" alt="Editan Capcut">
+                <div class="card-body">
+                    <h3 class="card-title">Editan Capcut</h3>
+                    <p class="card-text">Ini adalah hasil kegabutan saya, membuat konten keseharian di rumah maupun aktivitas lainnya, saya post di tiktok dan saya promosikan di Status WhatsApp, DLL.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="https://www.tiktok.com/@safaulnr?_r=1&_t=ZS-96bFUChZC" target="_blank" class="btn-tiktok">
+                🎵 Kunjungi TikTok Saya
+            </a>
+        </div>
+    </section>
+    </body>
+  <body>
+
+    <a href="#home" class="btn-back-to-top">▲ Back Home</a>
+    <button id="topBtn">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

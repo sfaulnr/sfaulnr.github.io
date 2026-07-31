@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Penghapusan Variabel JavaScript</title>
+</head>
+<body>
+	
+	<script>
+		//membuat variabel  object
+		let siswa = {
+			nama:"Andi",
+			umur: 16,
+			kelas: "XI RPL"
+		};
+		//menampilkan data sebelum dihapus
+		document.write("Sebelum dihapus:<br>");
+		document.write("Nama: " + siswa.nama +"<br>");
+		document.write("Umur: " + siswa.umur + "<br>");
+		document.write("Kelas: " + siswa.kelas + "<br><br>");
+		//menghapus variabel (properti) nama 
+		delete siswa.nama;
+		//menampilkan data setelah dihapus 
+		document.write("Setelah dihapus:<br>");
+		document.write("Nama: " + siswa.nama + "<br>");
+		document.write("Umur: " + siswa.umur + "<br>");
+		document.write("Kelas: " + siswa.kelas + "<br>");
+	</script>
+
+</body>
+</html>

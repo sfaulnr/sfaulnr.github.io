@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Program Penilai Siswa SMK </title>
+</head>
+<body>
+	<h1>Program Penilaian Siswa SMK</h1>
+ 	<script>
+ 		var nama = prompt("Name:","");
+ 		var nilaiakademik = prompt("Nilaiakademik:","");
+ 		var nilaipraktik = prompt("Nilaipraktik:","");
+ 		var kehadiran = prompt("Kehadiran(%):","");
+
+ 		document.write("<h2>Data siswi</h2>"); 
+ 		document.write("Nama siswa: " + nama + "<br/>");
+ 		document.write("Nilai Akademik: " + nilaiakademik + "<br/>");
+ 		document.write("Nilai Praktik: " + nilaipraktik + "<br/>");
+ 		document.write("Kehadiran: " + kehadiran + "%<br>");
+     	document.write("<hr>");
+
+
+ 		if (kehadiran > 80)  {
+ 			document.write("Status : ✅LULUS<br>");
+ 		} else if (nilaiakademik >= 75 && nilaipraktik >= 75 && kehadiran >= 80) {
+ 			document.write("Status : ⚠️REMEDIAL<br>");      
+ 		} 
+ 		var tidaklulus = !(nilaiakademik >=  75);
+ 		document.write("tidak Lulus :" + tidaklulus);
+</script>
+</body>
+</html>

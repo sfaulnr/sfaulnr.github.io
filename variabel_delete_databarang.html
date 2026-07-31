@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Penghapusan Variabel JavaScript</title>
+</head>
+<body>
+	<h1>Data Barang Sembako</h1>
+	<script>
+	
+		let sembako = {
+			namabarang: "beras",
+			harga:"Rp 12000",
+			stok: "50",
+			satuan: "Kg"
+		};
+		document.write("Sebelum dihapus:<br>");
+		document.write(" nama barang: "  + sembako.namabarang + "<br>");
+		document.write("harga: "  + sembako.harga +  "<br>");
+		document.write("stok: "  + sembako.stok +  "<br>");
+		document.write("satuan: "  + sembako.satuan +  "<br><br>");
+		
+		delete sembako.stok;
+
+		document.write("Setelah dihapus:<br>");
+		document.write("nama barang: "  + sembako.namabarang+  "<br>");
+		document.write("harga: "  + sembako.harga + "<br>");
+		document.write("stok: "  + sembako.stok +  "<br>"); //underfined
+		document.write("satuan: "  + sembako.satuan +  "<br>");
+	</script>
+
+</body>
+</html>
+
